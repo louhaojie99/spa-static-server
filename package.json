@@ -1,0 +1,17 @@
+{
+  "name": "spa-static-server",
+  "version": "1.0.0",
+  "description": "一个用于提供已构建的单页应用前端的简单 Express 服务器。",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^5.0.0"
+  }
+}
